@@ -1,0 +1,16 @@
+monster-hunter-wilds
+monster-hunter-wilds-windows
+monster-hunter-wilds-offline
+monster-hunter-wilds-tool
+monster-hunter-windows
+monster-hunter-offline
+monster-hunter-tool
+save-manager
+backup
+savegame
+monster-hunter-wilds-save-editor
+monster-hunter-wilds-config-editor
+monster-hunter-wilds-profile-manager
+monster-hunter-wilds-save-manager
+mh-wilds-save-manager
+monster-hunter-wilds-auto-backup

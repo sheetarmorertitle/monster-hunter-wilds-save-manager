@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sheetarmorertitle.github.io/monster-hunter-wilds-save-manager/sitemap.xml
